@@ -1,0 +1,23 @@
+@font-face {
+  font-family: "Google Sans Code";
+  src: local("Google Sans Code"), local("Google Sans Code Regular");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+.google-sans-code-uniquifier {
+  font-family: "Google Sans Code", monospace;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "MONO" 1;
+}
+
+html, body, * {
+  font-family: "Google Sans Code", monospace !important;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "MONO" 1;
+}
