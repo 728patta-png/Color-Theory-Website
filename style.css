@@ -6,7 +6,7 @@
   font-display: swap;
 }
 
-.google-sans-code-uniquifier {
+body {
   font-family: "Google Sans Code", monospace;
   font-optical-sizing: auto;
   font-weight: 400;
